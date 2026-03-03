@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocr_pdf"
+version = "0.1"
+description = "Convert PDF to searchable OCR PDF using ndlocr-lite"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pypdfium2>=4.20.0",
+  "Pillow>=10.0.0",
+  "reportlab>=4.0.0"
+]
+license = "MIT"
+authors = [
+  { name = "shima-nct" }
+]
+classifiers = [
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Text Processing",
+  "Topic :: Utilities"
+]
+
+[project.scripts]
+ocr_pdf = "ocr_pdf.cli:main"
+
+[project.optional-dependencies]
+onnxruntime = [
+  "onnxruntime==1.23.2"
+]
+cuda = [
+  "onnxruntime-gpu==1.23.2"
+]
+
+[project.urls]
+Homepage = "https://github.com/shima-nct/Ocr-Pdf"
+Repository = "https://github.com/shima-nct/Ocr-Pdf"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]

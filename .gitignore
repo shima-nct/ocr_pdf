@@ -1,0 +1,30 @@
+dist/
+build/
+
+# Temporary / cache
+*.tmp
+*.temp
+*.log
+*.cache
+_tmp*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+src/*.egg-info/
+build/lib/
+build/bdist.*/
+
+# Local outputs
+*_ocr.pdf
+
+# IDE / editor
+.vscode/
+.idea/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+.DS_Store
